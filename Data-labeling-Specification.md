@@ -1,3 +1,4 @@
+0. The data will be in form of image.
 1. We need to collect glass, Aluminum, and plastic.
 2. We will label the objects with color.
 3. We need to label objects based on type.
