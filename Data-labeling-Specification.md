@@ -5,3 +5,4 @@
 4. What is the perspective of the camera? Top view.
 5. We need balanced and diverse datasets.
 6. We need deformed objects in our dataset.
+7. Dark background is better.
