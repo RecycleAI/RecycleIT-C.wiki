@@ -6,4 +6,4 @@
 5. We need balanced and diverse datasets.
 6. We need deformed objects in our dataset.
 7. Dark background is better.
-8. Images are better to be from top.
+8. Images are better to be taken from top.
