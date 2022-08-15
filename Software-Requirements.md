@@ -1,10 +1,6 @@
 # Introduction
 
 ## Purpose
-This document aims to:
-- Defines all of the software requirements arising from special characteristic of the project.
-- Will not describe any design or implementation details. These details will be described in the design phase of the project.
-- Will not impose additional constraints on the software.
 
 ## Scope
 The scope of this document is:
