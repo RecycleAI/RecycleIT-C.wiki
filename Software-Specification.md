@@ -15,6 +15,7 @@ The following features are essential in the software:<br/>
 3.2. The operational accuracy of the classification process should not be lower than 95%.<br/>
 3.3. We need to classify objects at least with the rate of 10 Hz.<br/>
 3.4. We need to separate other unexpected objects.<br/>
+3.5. we need to create Automatic labeling tool.<br/>
 
 # 4. Limitations and restrictions
 The project has the following limitations:<br/>
