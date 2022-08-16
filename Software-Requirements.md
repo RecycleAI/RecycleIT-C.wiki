@@ -21,6 +21,9 @@ The scope of this document is:
 - What is the speed, response time, inference time, etc.?
 ## Accuracy
 - What is the accuracy, precision, etc.?
+
+- We want at least 95% accuracy
+- It should also have at least 98% precision on PET data and 95% for the rest of the data
 ## Attributes
 - What are portability, scalability, maintainability, etc. attributes?
 ## Design constraints
