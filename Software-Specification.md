@@ -26,7 +26,7 @@ The following features are essential in the software:<br/>
 - 3.4 we need to create Automatic labeling tool to facilitate dataset creation
 - 3.5 An automatic image extractor based on web scraping will enrich the dataset.
 - 3.6 The dataset will be augmented to increase the size of dataset.
-  - 3.6.1 [optional] the
+  - 3.6.1 [optional] Various deformation types can be labeled.
 
 # 4 Limitations and restrictions
 The project has the following limitations:<br/>
