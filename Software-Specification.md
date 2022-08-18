@@ -4,7 +4,7 @@ This document defines the specification of the **RecycleIT** software. This soft
 # 2 Purpose
 The project has the following goals:<br/>
 - 2.1 We want to reduce the costs of the recycling process.
- - 2.1.1 At the end of this project we should achieve a working prototype.
+  - 2.1.1 At the end of this project we should achieve a working prototype.
 - 2.2 We need to increase the accuracy of the recycling process by having a reliable automated process.
 - 2.3 We need a fast classification process due to the high load of recycled material daily.
  - 2.3.1 The software will be used in a recycling factory.
