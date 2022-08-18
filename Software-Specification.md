@@ -7,31 +7,34 @@ The project has the following goals:<br/>
   - 2.1.1 At the end of this project we should achieve a working prototype.
 - 2.2 We need to increase the accuracy of the recycling process by having a reliable automated process.
 - 2.3 We need a fast classification process due to the high load of recycled material daily.
- - 2.3.1 The software will be used in a recycling factory.
- - 2.3.2 The stream of images (video) are our inputs.
+  - 2.3.1 The software will be used in a recycling factory.
+  - 2.3.2 The stream of images (video) are our inputs.
 
 # 3 Features
 The following features are essential in the software:<br/>
 ### Classification
 - 3.1 The software should be able to separate various materials such as Aluminum cans, and plastic.
- - 3.1.1 We need to classify different colors of plastic.
- - 3.1.2 We need to distinguish different types of plastic.
- - 3.1.3 We need to separate other unexpected objects.
+  - 3.1.1 We need to classify different colors of plastic.
+  - 3.1.2 We need to distinguish different types of plastic.
+  - 3.1.3 We need to separate other unexpected objects.
 ### Accuracy
 - 3.2 The operational accuracy of the classification process should not be lower than 95%.
- - 3.2.1 The minimum accuracy for separation of PET will be 98%.
+  - 3.2.1 The minimum accuracy for separation of PET will be 98%.
 ### Performance
 - 3.3 We need to classify objects at least with the rate of 10 Hz.
 ### Dataset collection
 - 3.4 we need to create Automatic labeling tool to facilitate dataset creation
 - 3.5 An automatic image extractor based on web scraping will enrich the dataset.
 - 3.6 The dataset will be augmented to increase the size of dataset.
- - 3.6.1 [optional] the
+  - 3.6.1 [optional] the
 
 # 4 Limitations and restrictions
 The project has the following limitations:<br/>
+### Time
 - 4.1 We only have 12 week to have the first prototype.
+### Software
 - 4.2 The software should be easily extensible and scalable.
 - 4.3 The dataset will be imbalanced. Therefore the classification precision for various classes will be different.
+### Hardware
 - 4.4 In the production line we have a CCD sensor with moderate resolution.
 - 4.5 The inference hardware is an Nvidia Jetson board.
