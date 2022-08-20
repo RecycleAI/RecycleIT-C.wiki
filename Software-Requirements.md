@@ -27,5 +27,8 @@ The scope of this document is as follows:
 - What are portability, scalability, maintainability, etc. attributes?
 ## 2.6 Design constraints
 - Are there any limitations due to limited resources, programming languages, etc.?
-
+## 2.7 Style guidelines
+- What are the stylistic conventions to promote code readability?
+## 2.8 Continuous integration and continuous deployment (CI/CD)
+- What are the important steps for to deliver a new version of software? (development, testing, production, and monitoring phases of the software development)
 # 3 Appendix
