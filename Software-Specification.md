@@ -32,8 +32,8 @@ The following features are essential in the software:<br/>
   - 3.4.4.1 [optional] Various deformation types can be labeled.
 ### Preprocessing on images
 - 3.5.1 The format, resolution and size of the input images need to be standardize by the software.
-- 3.5.2 The software need to unify the background of images.
-- 3.5.3 
+- 3.5.2 The software needs to unify the background of images.
+- 3.5.3 The software needs to have an object detection tool. 
 # 4 Limitations and restrictions
 The project has the following limitations:<br/>
 ### Time
