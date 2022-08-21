@@ -17,16 +17,19 @@ The following features are essential in the software:<br/>
   - 3.1.1 We need to classify different colors of plastic.
   - 3.1.2 We need to distinguish different types of plastic.
   - 3.1.3 We need to separate other unexpected objects.
+  - 3.1.4 We need to clarify what "others" means.
+
 ### Accuracy
 - 3.2 The operational accuracy of the classification process should not be lower than 95%.
   - 3.2.1 The minimum accuracy for separation of PET will be 98%.
 ### Performance
 - 3.3 We need to classify objects at least with the rate of 10 Hz.
 ### Dataset collection
-- 3.4 we need to create Automatic labeling tool to facilitate dataset creation
-- 3.5 An automatic image extractor based on web scraping will enrich the dataset.
-- 3.6 The dataset will be augmented to increase the size of dataset.
-  - 3.6.1 [optional] Various deformation types can be labeled.
+- 3.4 we need to create Automatic labeling tool to facilitate dataset creation.
+- 3.5 We have to check the correctness of labeling.
+- 3.6 An automatic image extractor based on web scraping will enrich the dataset.
+- 3.7 The dataset will be augmented to increase the size of dataset.
+  - 3.7.1 [optional] Various deformation types can be labeled.
 
 # 4 Limitations and restrictions
 The project has the following limitations:<br/>
