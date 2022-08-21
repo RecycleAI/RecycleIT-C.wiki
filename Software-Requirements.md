@@ -20,7 +20,8 @@ The scope of this document is as follows:
 - **2.2.1** we need simple graphical user interface,
 - **2.2.2** We must also have demonstrator and monitor,
 ## 2.3 Performance
-- What is the speed, response time, inference time, etc.?
+- **2.3.1** Inference speed should be less than 100ms
+- **2.3.2** We need to classify objects at least with the rate of 10 Hz
 ## 2.4 Accuracy
 - **2.4.1** We want at least 95% accuracy for all type of classification.
 - **2.4.2** It should also have at least 98% precision on PET type.
