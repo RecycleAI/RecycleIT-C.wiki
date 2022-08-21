@@ -17,7 +17,8 @@ The scope of this document is as follows:
 ## 2.1 Functionality
 - What the software is supposed to do?
 ## 2.2 User interface
-- How does the software interact with people,
+- **2.2.1** we need simple graphical user interface,
+- **2.2.2** We must also have demonstrator and monitor,
 ## 2.3 Performance
 - What is the speed, response time, inference time, etc.?
 ## 2.4 Accuracy
