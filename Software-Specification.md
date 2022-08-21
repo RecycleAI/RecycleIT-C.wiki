@@ -24,13 +24,16 @@ The following features are essential in the software:<br/>
   - 3.2.1 The minimum accuracy for separation of PET will be 98%.
 ### Performance
 - 3.3 We need to classify objects at least with the rate of 10 Hz.
-### Dataset collection
-- 3.4 we need to create Automatic labeling tool to facilitate dataset creation.
-- 3.5 We have to check the correctness of labeling.
-- 3.6 An automatic image extractor based on web scraping will enrich the dataset.
-- 3.7 The dataset will be augmented to increase the size of dataset.
-  - 3.7.1 [optional] Various deformation types can be labeled.
-
+### Dataset collection and labeling
+- 3.4.1 we need to create Automatic labeling tool to facilitate dataset creation.
+- 3.4.2 We have to check the correctness of labeling with statistical methods. *Maybe we need to have two steps of labeling verification.* 
+- 3.4.3 An automatic image extractor based on web scraping will enrich the dataset.
+- 3.4.4 The dataset will be augmented to increase the size of dataset.
+  - 3.4.4.1 [optional] Various deformation types can be labeled.
+### Preprocessing on images
+- 3.5.1 The format, resolution and size of the input images need to be standardize by the software.
+- 3.5.2 The software need to unify the background of images.
+- 3.5.3 
 # 4 Limitations and restrictions
 The project has the following limitations:<br/>
 ### Time
