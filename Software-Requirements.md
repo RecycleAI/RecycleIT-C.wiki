@@ -10,7 +10,9 @@ The scope of this document is as follows:
 - **1.2.3** Will not impose additional constraints on the software.
 
 ## 1.3 Definitions
-
+- **Performance** is the rate at which the whole system detects and classifies an object. We measure this rate with the unit of time.
+- **Accuracy** of a classifier is the ratio of correct classification of input data with respect to total number of inputs.
+- **Label** which is necessary for our supervised learning methods, is a string that specifies the type (material) and color of waste.
 
 # 2 Overall description of requirements
 ## 2.1 Functional requirements:
