@@ -65,9 +65,66 @@ two types of traceability:
 2) Forward traceability i.e., to all documents spawned by the SRS.
 
 ## 4) Joint preparation of the SRS;
-
+The customer and the supplier should work together to produce a well-written and completely understood SRS.
 
 ## 5) SRS evolution;
 ## 6) Prototyping;
+A prototype should be used as a way to elicit software requirements.
+
 ## 7) Embedding design in the SRS;
+The SRS writer(s) should clearly distinguish between identifying required design constraints and projecting a specific design.
+The SRS should not normally specify design items such as the following:
+a) Partitioning the software into modules;
+b) Allocating functions to the modules;
+c) Describing the flow of information or control between modules;
+d) Choosing data structures
+
+###Necessary design requirements
+Examples of valid design constraints are physical requirements, performance requirements, software development standards, and software quality assurance.
+
 ## 8) Embedding project requirements in the SRS.
+Project requirements such as  Cost, Delivery schedules, Reporting procedures, Software development methods, Quality assurance, Validation and verification criteria, and Acceptance procedures should not be included in the SRS.
+
+#The parts of an SRS
+A good SRS includes:
+##1. Introduction
+###1.1 Purpose
+a) Delineate the purpose of the SRS;
+b) Specify the intended audience for the SRS.
+
+###1.2 Scope
+a) Identify the software product(s) to be produced by name.
+b) Explain what the software product(s) will, and, if necessary, will not do;
+c) Describe the application of the software being specified, including relevant benefits, objectives, and goals;
+d) Be consistent with similar statements in higher-level specifications (e.g., the system requirements specification), if they exist.
+
+###1.3 Definitions, acronyms, and abbreviations
+###1.4 References
+###1.5 Overview
+a) Describe what the rest of the SRS contains;
+b) Explain how the SRS is organized.
+
+##2. Overall description
+###2.1 Product perspective
+
+###2.2 Product functions
+
+
+
+###2.3 User characteristics
+###2.4 Constraints
+###2.5 Assumptions and dependencies
+##3. Specific requirements 
+##Appendixes
+##Index
+
+
+
+
+
+
+
+
+
+
+
