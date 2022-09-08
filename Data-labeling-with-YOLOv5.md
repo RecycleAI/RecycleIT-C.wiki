@@ -2,7 +2,9 @@ YOLO (You Only Look Once) is an extremely fast and accurate object detection alg
 In the architecture, YOLOv5 consists of four main parts: input, backbone, neck, and output. The input terminal mainly contains the preprocessing of the data, including data augmentation. The backbone network extracts feature maps of different sizes from the input image by multiple convolution and pooling.
  Bottleneck in one side is used to reduce the amount of calculation and increase the speed of inference, and on the other side helps to improve the detection accuracy. As a final detection step, the head output is mainly used to predict targets of different sizes on feature maps.
  The YOLOv5 consists of four architectures, named YOLOv5s, YOLOv5m, YOLOv5l, and YOLOv5x. The main difference between them lies in the number of feature extraction modules and convolution kernels at specific locations on the network. The network structure of YOLOv5 shown below:
-![Screenshot from 2022-09-08 16-20-36](https://user-images.githubusercontent.com/74295283/189147031-4999c6ef-0a3d-40f4-a53a-811bfd9d4228.png)
+
+<img src="https://user-images.githubusercontent.com/74295283/189147031-4999c6ef-0a3d-40f4-a53a-811bfd9d4228.png" class="center" width="450">
+
 
 Yolo do annotation by putting bounding box on detected objects. The annotations format is like following:
 (object class ID) (X center) (Y center) (Box width) (Box height)
