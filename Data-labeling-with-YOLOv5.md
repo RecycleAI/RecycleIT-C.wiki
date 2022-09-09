@@ -17,9 +17,29 @@ In order to train YOLO, we used the drinking waste classification dataset in Kag
 
 ## YOLO on Kaggle data set
 
-The Kaggle data set contains 
+The Kaggle data set contains 4811 images in 4 Aluminium, Glass, PET and HDPE classes. We use this data set to customize the YOLO algorithm weights based on some related category of images with our own dataset. The code is available in link [5]. In this code, after it clone with YOLO's github, it uses Roboflow to make our dataset in YOLOv5 format. Roboflow also gives us this possibility to annotate raw images. In order to use Roboflow you need to:
+1. make an account in Roboflow website,
+2. Upload your images, their labels and a text file contains the name and number of classes,
+3. Decide about the train, validation and test split percentage.
+4. Resize or drop images,
+5. Do the augmentation,
+6. Finally, generate the yolo version of your data set. 
 
-## Links and refrences
+In our study:
+*  The 70% of images (3.3K images) placed in training set and 30% of them separated as a validation and test sets (951 images for validation set and 471 images for test set). 
+* The images resized into 416x416 pixels. 
+* In order to augmenting images, the rotation of 90&deg; clockwise and counter clockwise, &plusmn;15% vertical and horizontal shearing and 32% zoom in have been applied. 
+
+In the end Roboflow generate a URL key, which you can use it in YOLO model in colab and replace it with the example that written into the code in link [5] and start to train the model. Here we train our model with batch size 16 in 100 epochs and it takes 2.518 hours to finish training process. In the following the performance of the network is illustrated:
+<p align="center">
+ <img width="800" src="https://user-images.githubusercontent.com/74295283/189362155-7057b706-9f64-4458-9ed6-ef753b54ec13.png">
+</p>
+
+
+
+ Roboflow can also do training by itself. After clicking train the model icon in the web page, it start to do training and it takes time to finish the training procedure. When the training has been finished, it gives you this opportunity to upload a non-seen image and it put bounding box on it and label it automatically. 
+
+## Links and references
 [1] Li, Zhuang, et al. "A two-stage industrial defect detection framework based on improved-yolov5 and optimized-inception-resnetv2 models." Applied Sciences 12.2 (2022): 834.
 
 [2] [How to download and use labellmg](https://github.com/heartexlabs/labelImg)
@@ -27,3 +47,5 @@ The Kaggle data set contains
 [3] [How to use Roboflow](https://app.roboflow.com/)
 
 [4] [Kaggle dataset](https://www.kaggle.com/datasets/arkadiyhacks/drinking-waste-classification)
+
+[5] [YOLO code](https://colab.research.google.com/github/roboflow-ai/yolov5-custom-training-tutorial/blob/main/yolov5-custom-training.ipynb)
