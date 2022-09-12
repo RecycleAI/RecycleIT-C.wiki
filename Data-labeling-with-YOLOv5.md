@@ -36,7 +36,7 @@ In the end, Roboflow generates a URL key, which can be used in the YOLO model in
 </p>
 
 
- Roboflow can also do training by itself. After clicking the train model icon on the web page, it starts to do training. It takes time to finish the training procedure. When the training has been finished, you can upload a non-seen image and Roboflow put a bounding box on it, and label it automatically. 
+ Roboflow also makes it easy to establish an active learning pipeline. After clicking the train model icon on the web page, it starts to do training. It takes time to finish the training procedure. When the training has been finished, you can upload a non-seen image and Roboflow put a bounding box on it, and label it automatically. 
 <p align="center">
  <img width="800" src="https://user-images.githubusercontent.com/74295283/189662768-a88fdf5e-ba4b-4262-a206-68f51be09059.png">
 </p>
