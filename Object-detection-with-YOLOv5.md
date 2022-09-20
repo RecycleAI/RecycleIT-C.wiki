@@ -41,6 +41,14 @@ In the end, Roboflow generates a URL key, which can be used in the YOLO model in
  <img width="800" src="https://user-images.githubusercontent.com/74295283/189662768-a88fdf5e-ba4b-4262-a206-68f51be09059.png">
 </p>
 
+## Import the model
+In the first step we need to clone the YOLOV5 repository and install requirements.txt. Models and datasets download automatically from the latest YOLOv5 release.
+
+`!git clone https://github.com/ultralytics/yolov5  # clone repo
+%cd yolov5`
+%pip install -qr requirements.txt # install dependencies
+%pip install -q roboflow`
+
 
 
 ## Links and references
